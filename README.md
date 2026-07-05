@@ -152,7 +152,7 @@ FinanceAI is a comprehensive financial analysis platform that combines real-time
 
 ```bash
 # Clone the repository
-git clone https://github.com/RobinMillford/Ai-Finance.git
+git clone https://github.com/MeAkash77/AgentCRM-Multi-Agent-Enterprise-Customer-Platform-AI-Powered-Financial-Analysis.git
 cd Ai-Finance
 
 # Install dependencies
@@ -372,13 +372,6 @@ Please ensure:
 - Tests pass (`npm test`)
 - Accessibility guidelines are followed
 - Documentation is updated
-
-## Author
-
-**Yamin Hossain**
-
-- LinkedIn: [Yamin Hossain](https://www.linkedin.com/in/yamin-hossain-38a3b3263)
-- GitHub: [@RobinMillford](https://github.com/RobinMillford)
 
 ## Acknowledgments
 
